@@ -118,7 +118,11 @@ set listchars=tab:▸\ ,eol:¬
 
 " ========================================================================================
 " set unnamed clipboard
-set clipboard=unnamedplus
+if system('uname -s') == "Darwin\n"
+  set clipboard=unnamed "OSX
+else
+  set clipboard=unnamedplus "Linux
+endif
 
 
 "==========================================================================="
